@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Packaging
+dist/
+build/
+*.egg-info/
+
+# Local/demo files
+attendance.csv
+timetable.csv
